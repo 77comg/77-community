@@ -72,7 +72,7 @@ body{background:#0a0a0b;color:#f3f5f8;margin:0;overflow-x:hidden;font-family:Taj
    <span class="hidden min-[420px]:block leading-none"><span class="block font-gaming text-[22px] tracking-[.06em]" dir="ltr">77 COMMUNITY</span><span class="block text-[9px] font-bold text-gold/50 mt-1.5">مركز مجتمع 77 للبث المباشر</span></span>
   </a>
   <div class="hidden lg:flex items-center gap-0.5 text-[12.5px] font-black">
-   <a href="#streamers" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">البثاثين</a>
+   <a href="#watch" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">البث</a><a href="#streamers" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">البثاثين</a>
    <a href="#support" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">الدعم</a>
    <a href="#members" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">الأعضاء</a><a href="#clips" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">اللقطات</a>
    <a href="#top-supporters" class="px-3 py-2 rounded-xl text-white/55 hover:text-white hover:bg-white/[.06] transition">الداعمين</a>
@@ -126,6 +126,10 @@ body{background:#0a0a0b;color:#f3f5f8;margin:0;overflow-x:hidden;font-family:Taj
 
 <div class="hq-strip" aria-hidden="true"><div class="hq-track" id="trk"></div></div>
 
+<section id="watch" class="pt-12 md:pt-16 scroll-mt-28"><div class="reveal"><div class="flex items-end gap-3 md:gap-4 mb-6"><span class="font-gaming text-4xl md:text-6xl leading-[.8] text-stroke-gold" dir="ltr">LIVE</span><div class="flex-1"><h2 class="text-2xl md:text-4xl font-black text-white">ساحة البث المباشر</h2><p class="text-sm text-white/50 mt-1 font-medium">شاهد وتفاعل مع الشات من نفس الصفحة.</p><div class="rule-gold mt-3"></div></div></div></div>
+<div id="tabs" class="flex flex-wrap gap-2 mb-3"></div>
+<div class="rounded-[24px] p-[1.5px] bg-gradient-to-l from-gold-light via-gold/40 to-white/10 shadow-[0_0_40px_rgba(196,200,206,.15)]"><div class="rounded-[22.5px] bg-wine-950 overflow-hidden"><div class="grid lg:grid-cols-[1fr_340px]"><div class="aspect-video bg-black"><iframe id="pl" class="w-full h-full border-0" allowfullscreen allow="autoplay; fullscreen" title="Kick player"></iframe></div><div class="h-[420px] lg:h-auto border-t lg:border-t-0 lg:border-s border-gold/15"><iframe id="ch" class="w-full h-full border-0" title="Kick chat"></iframe></div></div>
+<div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3 border-t border-gold/15"><div class="min-w-0"><p id="wT" class="font-black text-white truncate">—</p><p id="wS" class="text-[11px] text-white/45 truncate"></p></div><a id="wL" href="https://kick.com" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-gradient-to-b from-gold-light to-gold text-wine-950 font-black text-sm">افتح على كيك</a></div></div></div></section>
 <section id="streamers" class="pt-12 md:pt-16 scroll-mt-28">
  <div class="reveal"><div class="flex items-end gap-3 md:gap-4 mb-6 md:mb-9"><span class="font-gaming text-4xl md:text-6xl leading-[.8] text-stroke-gold" dir="ltr">01</span><div class="flex-1"><div class="flex items-center gap-2.5 flex-wrap"><h2 class="text-2xl md:text-4xl font-black text-white">ساحة البثاثين</h2><span class="hidden sm:inline text-[10px] font-bold tracking-[.3em] text-gold/40" dir="ltr">STREAMERS ARENA</span></div><p class="text-sm text-white/50 mt-1 font-medium">أبطال مجتمع 77 على كيك — اختر بثاثك.</p><div class="rule-gold mt-3"></div></div></div></div>
  <div id="cards" class="grid sm:grid-cols-2 gap-3 md:gap-4"></div>
@@ -167,9 +171,9 @@ var LOGO="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAyAAAAMgCAYAAADbcAZoAAEA
 /* ===== EDIT HERE ===== */
 var CFG={discord:"#",
  streamers:[
-  {n:"a20z",k:"a20z",f:1300,d:"#",a:"https://files.kick.com/images/user/1135770/profile_image/conversion/7fc5d0b4-54d6-4f8f-9979-a3b942645df1-fullsize.webp",members:[]},
-  {n:"xLooka",k:"xlooka",f:275,d:"#",a:"https://files.kick.com/images/user/13013458/profile_image/conversion/e84a4b88-4dbf-4526-ab45-a573fe2a4931-fullsize.webp",members:[]},
-  {n:"L7iH",k:"l7ih",f:182,d:"#",a:"https://files.kick.com/images/user/43914462/profile_image/conversion/e0ceece6-127f-43fb-b7f2-8729fbda2796-fullsize.webp",members:[]},
+  {n:"a20z",k:"a20z",f:1300,d:"https://creators.sa/a20z",a:"https://files.kick.com/images/user/1135770/profile_image/conversion/7fc5d0b4-54d6-4f8f-9979-a3b942645df1-fullsize.webp",members:[]},
+  {n:"xLooka",k:"xlooka",f:275,d:"https://creators.sa/cyz",a:"https://files.kick.com/images/user/13013458/profile_image/conversion/e84a4b88-4dbf-4526-ab45-a573fe2a4931-fullsize.webp",members:[]},
+  {n:"L7iH",k:"l7ih",f:182,d:"https://creators.sa/l7ih1",a:"https://files.kick.com/images/user/43914462/profile_image/conversion/e0ceece6-127f-43fb-b7f2-8729fbda2796-fullsize.webp",members:[]},
   {n:"I7vw3",k:"i7vw3",f:86,d:"#",a:"https://files.kick.com/images/user/6137221/profile_image/conversion/cfb063dc-161f-48de-a279-278c75c8f495-fullsize.webp",members:[]}
  ],
  supporters:[] /* [{n:"name",a:"amount"}] */
@@ -224,10 +228,20 @@ function status(){var n=S.filter(function(x){return x.live}).length;
  document.getElementById('nTxt').textContent=document.getElementById('hTxt').textContent=n?'مباشر الآن: '+n:'غير متصل حالياً';
  var d=document.getElementById('nDot');d.className='w-2 h-2 rounded-full '+(n?'bg-[#53fc18] animate-pulse':'bg-white/30');
  document.getElementById('hTxt').className='text-sm font-black '+(n?'text-[#53fc18]':'text-white/70')}
+var cur=null,man=false,shown=null;
+function theater(){
+ if(!man){var lv=S.filter(function(x){return x.live})[0];cur=(lv||S[0]).k}
+ var c=S.filter(function(x){return x.k===cur})[0]||S[0];
+ document.getElementById('tabs').innerHTML=S.map(function(x){var on=x.k===c.k;return '<button data-k="'+e(x.k)+'" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl font-black text-sm border transition '+(on?'bg-gradient-to-b from-gold-light to-gold text-wine-950 border-gold':'bg-white/[.05] text-white/70 border-gold/20 hover:border-gold/60')+'"><span class="w-2 h-2 rounded-full '+(x.live?'bg-[#53fc18] animate-pulse':'bg-white/30')+'"></span><span dir="ltr">'+e(x.n)+'</span></button>'}).join('');
+ document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){man=true;cur=b.dataset.k;theater()}});
+ if(shown!==c.k){shown=c.k;document.getElementById('pl').src='https://player.kick.com/'+encodeURIComponent(c.k)+'?autoplay=false&muted=true';document.getElementById('ch').src='https://kick.com/popout/'+encodeURIComponent(c.k)+'/chat'}
+ document.getElementById('wT').textContent=c.live?(c.title||'بث مباشر الآن'):c.n+' — غير متصل حالياً';
+ document.getElementById('wS').textContent=c.live?'مباشر • '+fmt(c.viewers||0)+' مشاهد'+(c.cat?' • '+c.cat:''):'يظهر آخر بث أو التسجيل عند البدء';
+ document.getElementById('wL').href='https://kick.com/'+encodeURIComponent(c.k)}
 function live(){fetch('/api/kick').then(function(r){return r.ok?r.json():Promise.reject()}).then(function(d){
  (d.channels||[]).forEach(function(c){var s=S.filter(function(x){return x.k===c.slug})[0];if(!s)return;['a','f','live','viewers','title','cat','thumb'].forEach(function(k){if(c[k]!=null&&c[k]!=='')s[k]=c[k]})});
- CL=d.clips||[];VD=d.videos||[];draw();drawMedia();status()}).catch(function(){})}
-live();setInterval(live,60000);
+ CL=d.clips||[];VD=d.videos||[];draw();drawMedia();status();theater()}).catch(function(){})}
+theater();live();setInterval(live,60000);
 var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-visible');io.unobserve(x.target)}})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(function(r){io.observe(r)});
 </script>
